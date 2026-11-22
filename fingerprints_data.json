@@ -10321,6 +10321,13 @@
             "description": "CookieHub is a platform that helps website owners comply with data privacy regulations such as GDPR and CCPA by providing tools for managing cookie consent, tracking consent preferences, and ensuring legal compliance related to online tracking and data collection practices.",
             "website": "https://www.cookiehub.com"
         },
+        "CookieOfficer": {
+            "cookies": {
+                "co_consent": ""
+            },
+            "description": "CookieOfficer is a consent management platform for websites with cookie scanning, automatic script blocking and Google Consent Mode v2 support.",
+            "website": "https://cookieofficer.com"
+        },
         "CookieYes": {
             "js": [
                 "cookieyes"
@@ -14510,6 +14517,15 @@
             ],
             "description": "Evvnt is a digital events marketing and management platform.",
             "website": "https://evvnt.com"
+        },
+        "ExaSpark": {
+            "meta": {
+                "generator": [
+                    "^exaspark$"
+                ]
+            },
+            "description": "ExaSpark is an AI app builder that builds, publishes and hosts websites and Android apps from a text prompt.",
+            "website": "https://exaspark.ai"
         },
         "ExactMetrics": {
             "js": [
@@ -19593,6 +19609,18 @@
             ],
             "description": "HelpOnClick is a live chat and customer tracking platform designed to support real-time communication and monitor visitor interactions on websites.",
             "website": "https://helponclick.com"
+        },
+        "Helpvane": {
+            "js": [
+                "helpvanewidget"
+            ],
+            "meta": {
+                "generator": [
+                    "^helpvane$"
+                ]
+            },
+            "description": "Helpvane is an AI customer support chat widget and shopper assistant for websites and online stores.",
+            "website": "https://helpvane.com"
         },
         "Helpwise": {
             "description": "Helpwise is a customer service platform that helps you manage all customer communication from a single place.",
@@ -25262,6 +25290,13 @@
             "description": "Lovable is an AI-powered collaborative page builder for generating UI components, projects, and templates in real time.",
             "website": "https://lovable.dev"
         },
+        "LovedByAI": {
+            "js": [
+                "geoguru_llm_tracking.proxyurl"
+            ],
+            "description": "LovedByAI is a WordPress plugin for AI search optimisation (generative engine optimisation) that adds structured data and tracks referral traffic from AI assistants.",
+            "website": "https://www.lovedby.ai"
+        },
         "Lovi": {
             "js": [
                 "__lovimsghandler",
@@ -27671,6 +27706,16 @@
         "Modal Forms": {
             "description": "Modal Forms is a tool that enhances your website by adding interactive pop-ups.",
             "website": "https://www.modalforms.com"
+        },
+        "Model Context Protocol": {
+            "headers": {
+                "access-control-allow-headers": "\\bmcp-(?:session-id|protocol-version)\\b",
+                "access-control-expose-headers": "\\bmcp-(?:session-id|protocol-version)\\b",
+                "mcp-session-id": "",
+                "www-authenticate": "resource_metadata=\"https?://[^\"]+/\\.well-known/oauth-protected-resource/mcp/?\""
+            },
+            "description": "Model Context Protocol (MCP) is an open protocol that connects AI applications to external tools and data sources.",
+            "website": "https://modelcontextprotocol.io"
         },
         "Modelo": {
             "js": [
@@ -34967,6 +35012,21 @@
             "description": "QoreAI is an all-in-one collaboration operating system designed for the automotive industry.",
             "website": "https://www.qoreai.com"
         },
+        "Qorfechi": {
+            "js": [
+                "qorfechi.platform"
+            ],
+            "headers": {
+                "x-powered-by": "^qorfechi$"
+            },
+            "meta": {
+                "generator": [
+                    "^qorfechi$"
+                ]
+            },
+            "description": "Qorfechi is a hosted website builder and CMS from Iran with online store, CRM, booking and online course modules.",
+            "website": "https://qorfechi.com"
+        },
         "Qpien": {
             "js": [
                 "qpieniframeaction",
@@ -37833,6 +37893,19 @@
                 "sim.medium": []
             },
             "website": "https://simgroep.nl/internet/portfolio-contentbeheer_41623/"
+        },
+        "SLAED CMS": {
+            "meta": {
+                "generator": [
+                    "^(?:slaed cms(?: ([\\d.]+))?|open slaed)\\;version:\\1"
+                ],
+                "sl-token": []
+            },
+            "implies": [
+                "PHP"
+            ],
+            "description": "SLAED CMS is a free and open-source content management system written in PHP.",
+            "website": "https://slaed.net"
         },
         "SM Sold": {
             "meta": {
@@ -42887,6 +42960,29 @@
             },
             "description": "Stencil is an AI app builder that creates, hosts and publishes web apps from a plain-language description.",
             "website": "https://hellostencil.com"
+        },
+        "SterkCommerce": {
+            "cookies": {
+                "sterk_search_bucket": ""
+            },
+            "js": [
+                "sterkcommerce.name",
+                "sterkcommerce.version"
+            ],
+            "headers": {
+                "x-powered-by": "^sterkcommerce$"
+            },
+            "meta": {
+                "generator": [
+                    "^sterkcommerce(?: cloud)?(?: ([\\d.]+))?$\\;version:\\1"
+                ]
+            },
+            "implies": [
+                "Next.js",
+                "React"
+            ],
+            "description": "SterkCommerce is a headless e-commerce platform and CMS (Next.js storefront with Magento or custom backends) by Sterk Commerce.",
+            "website": "https://sterkcommerce.com"
         },
         "Stetic Analytics": {
             "js": [
