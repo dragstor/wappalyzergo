@@ -31254,6 +31254,13 @@
             "description": "Outplay is a sales engagement platform that uses AI to optimize interactions and support fast-scaling small and medium-sized businesses.",
             "website": "https://outplay.ai"
         },
+        "Outpush": {
+            "js": [
+                "pushmastertag"
+            ],
+            "description": "Outpush monetizes web push notifications; publishers load an SDK from cdn.pushmaster-cdn.xyz which beacons to ingest.pushmaster-cdn.xyz.",
+            "website": "https://outpush.io"
+        },
         "Ova": {
             "js": [
                 "cffoptions.placeholder",
@@ -31344,6 +31351,10 @@
             ],
             "description": "PCRecruiter is an ATS/CRM hybrid SaaS solution for recruiting and sourcing professionals.",
             "website": "https://www.pcrecruiter.net"
+        },
+        "PDF Embedder": {
+            "description": "PDF Embedder is a WordPress plugin that embeds PDF files in posts and pages with a responsive viewer.",
+            "website": "https://wordpress.org/plugins/pdf-embedder/"
         },
         "PDF.js": {
             "js": [
@@ -38392,6 +38403,10 @@
             "description": "Sameday is an AI-powered platform that provides automated phone answering and communication services for home service businesses.",
             "website": "https://www.gosameday.com"
         },
+        "Samhub": {
+            "description": "Samhub is a Swedish data/advertising platform whose collection runs on dep-x.com and brainnordic.com hosts.",
+            "website": "https://samhub.io"
+        },
         "Samsung Food": {
             "js": [
                 "whisk-jsp.push",
@@ -39351,6 +39366,13 @@
             ],
             "description": "SevenRooms is an fully-integrated reservation, seating and restaurant management system.",
             "website": "https://sevenrooms.com"
+        },
+        "Sevio": {
+            "js": [
+                "sevioads"
+            ],
+            "description": "Sevio is an ad platform; sites load its loader from cdn.adx.ws, declare sevioads placements and request adx.ws endpoints.",
+            "website": "https://sevio.com"
         },
         "Sezzle": {
             "js": [
@@ -43598,6 +43620,10 @@
             "description": "SuperBuzz is a platform that uses AI-powered campaigns to help businesses increase sales performance.",
             "website": "https://www.superbuzz.io"
         },
+        "SuperHosting.BG": {
+            "description": "SuperHosting.BG is a Bulgarian web hosting provider, part of the team.blue group.",
+            "website": "https://www.superhosting.bg"
+        },
         "SuperHote": {
             "description": "SuperHote is a hotel management software designed to streamline hotel bookings, reservations, and other management tasks.",
             "website": "https://www.superhote.com"
@@ -43849,6 +43875,10 @@
             ],
             "description": "Swiper is a JavaScript library that creates modern touch sliders with hardware-accelerated transitions.",
             "website": "https://swiperjs.com"
+        },
+        "Swizzonic": {
+            "description": "Swizzonic is a Swiss registrar/hosting provider; hosted domains use swizzonic.ch nameservers.",
+            "website": "https://swizzonic.ch"
         },
         "Swoogo": {
             "js": [
@@ -45650,6 +45680,13 @@
         "Tix": {
             "description": "Tix is a system designed for managing event tickets, allowing users to organize, distribute, and track tickets.",
             "website": "https://www.tix.com"
+        },
+        "ToberHost": {
+            "headers": {
+                "x-powered-by": "toberhost"
+            },
+            "description": "ToberHost is an Indonesian web hosting and website development provider.",
+            "website": "https://toberhost.com"
         },
         "TocToc": {
             "js": [
@@ -53214,6 +53251,13 @@
         },
         "eucookie.eu": {
             "website": "https://www.eucookie.eu/"
+        },
+        "evoSeller": {
+            "js": [
+                "evoseller.version"
+            ],
+            "description": "evoSeller is a CRM for e-commerce and service businesses with WhatsApp messaging, marketing automation, campaigns and AI agents.",
+            "website": "https://evoseller.com"
         },
         "ewiz commerce": {
             "description": "ewiz commerce is a B2B solution that integrates advanced eCommerce technology and AI to help manufacturers, distributors, and wholesalers streamline operations and improve ROI.",
