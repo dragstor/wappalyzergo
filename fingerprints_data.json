@@ -7764,6 +7764,15 @@
             "description": "Carts Guru is the all-in-one marketing automation tool for ecommerce stores.",
             "website": "https://www.carts.guru"
         },
+        "Cartsome": {
+            "meta": {
+                "generator": [
+                    "^cartsome$"
+                ]
+            },
+            "description": "Cartsome is a software-as-a-service ecommerce platform for running online shops.",
+            "website": "https://cartsome.com"
+        },
         "Cartum": {
             "js": [
                 "horoshop.widgets"
@@ -8490,6 +8499,10 @@
         "Cisco": {
             "description": "Cisco networking, collaboration and security services domain verification.",
             "website": "https://www.cisco.com"
+        },
+        "Cisco Intersight": {
+            "description": "Cisco Intersight is a cloud-based infrastructure management platform.",
+            "website": "https://intersight.com"
         },
         "Citizen Space": {
             "js": [
@@ -11653,6 +11666,10 @@
             "description": "Delivra is a premium email marketing tracking software.",
             "website": "https://www.delivra.com"
         },
+        "Dell Technologies": {
+            "description": "Dell Technologies provides a domain verification service for its business customers.",
+            "website": "https://www.dell.com"
+        },
         "Delm": {
             "description": "Delm is a customisable and multilingual delivery date estimation app for Shopify, providing shipping information.",
             "website": "https://delm.io"
@@ -12712,6 +12729,24 @@
         },
         "Dropbox": {
             "website": "https://www.dropbox.com"
+        },
+        "Dropify": {
+            "js": [
+                "dropify.store"
+            ],
+            "headers": {
+                "x-powered-by": "^dropify$"
+            },
+            "meta": {
+                "generator": [
+                    "^dropify$"
+                ]
+            },
+            "implies": [
+                "Next.js"
+            ],
+            "description": "Dropify is a hosted ecommerce platform for cash-on-delivery stores, mainly in North Africa and the Middle East.",
+            "website": "https://dropify.shop"
         },
         "Droplabs": {
             "js": [
@@ -14921,6 +14956,18 @@
             ],
             "description": "Faire is an online wholesale marketplace embed that enables retailers to browse and purchase products directly from independent brands within their existing platform.",
             "website": "https://www.faire.com"
+        },
+        "FalakCart": {
+            "cookies": {
+                "falakcart-session": ""
+            },
+            "meta": {
+                "generator": [
+                    "^falakcart$"
+                ]
+            },
+            "description": "FalakCart is an ecommerce platform for creating and hosting online stores, primarily serving merchants in Saudi Arabia and the Gulf region.",
+            "website": "https://falakcart.com"
         },
         "FalguniThemes Nisarg": {
             "js": [
@@ -17364,6 +17411,22 @@
                 "\u003clink[^\u003e]+?id=\"gxtheme_css_reference\""
             ],
             "website": "https://www.genexus.com/"
+        },
+        "General Translation": {
+            "cookies": {
+                "generaltranslation.enable-i18n": "",
+                "generaltranslation.locale": "",
+                "generaltranslation.locale-routing-enabled": "",
+                "generaltranslation.referrer-locale": ""
+            },
+            "js": [
+                "__generaltranslation"
+            ],
+            "headers": {
+                "x-generaltranslation-locale": ""
+            },
+            "description": "General Translation is an internationalization platform with open-source i18n libraries for React, Next.js and Vue and an AI translation service.",
+            "website": "https://generaltranslation.com"
         },
         "GenerateBlocks": {
             "description": "GenerateBlocks is a WordPress plugin that has the trappings of a page builder.",
@@ -20074,6 +20137,9 @@
             "website": "https://www.hoowla.com"
         },
         "Horoshop": {
+            "cookies": {
+                "horoshop_phpsessid": ""
+            },
             "js": [
                 "horoshop.widgets",
                 "horoshoprecaptcha",
@@ -22877,6 +22943,14 @@
             "description": "Keybase is for keeping everyone's chats and files safe, from families to communities to companies. MacOS, Windows, Linux, iPhone, and Android.",
             "website": "https://keybase.io/"
         },
+        "Keycloak": {
+            "cookies": {
+                "kc_auth_session_hash": "",
+                "kc_restart": ""
+            },
+            "description": "Keycloak is an open-source identity and access management server that provides single sign-on over OpenID Connect and SAML.",
+            "website": "https://www.keycloak.org"
+        },
         "Keymailer": {
             "js": [
                 "keymailer",
@@ -24208,6 +24282,14 @@
             ],
             "description": "Legal Monster is a consent and privacy management solution, which helps businesses maintain compliance with ePrivacy, marketing requirements and General Data Protection Regulation (GDPR).",
             "website": "https://www.legalmonster.com"
+        },
+        "Lemmy": {
+            "js": [
+                "isodata.lemmy_external_host",
+                "isodata.site_res.version"
+            ],
+            "description": "Lemmy is a free, open-source link aggregator and discussion platform that federates with other servers over ActivityPub.",
+            "website": "https://join-lemmy.org"
         },
         "Lemon Squeezy": {
             "js": [
@@ -25869,8 +25951,11 @@
             "cookies": {
                 "maho_session": ""
             },
+            "js": [
+                "mahofetch",
+                "mahoonready"
+            ],
             "implies": [
-                "MySQL",
                 "PHP"
             ],
             "description": "Maho is a modern, open-source ecommerce platform forked from OpenMage, offering enhanced developer experience while maintaining Magento 1 compatibility.",
@@ -26996,6 +27081,17 @@
         "MetaSlider": {
             "description": "MetaSlider is a WordPress plugin for adding responsive sliders and carousels to websites.",
             "website": "https://www.metaslider.com"
+        },
+        "Metabase": {
+            "cookies": {
+                "metabase.device": ""
+            },
+            "js": [
+                "metabasebootstrap",
+                "metabasebootstrap.version.tag"
+            ],
+            "description": "Metabase is an open-source business intelligence tool for querying databases and building dashboards.",
+            "website": "https://www.metabase.com"
         },
         "Meteor": {
             "js": [
@@ -30021,12 +30117,18 @@
                 ]
             },
             "implies": [
-                "Less",
                 "PostgreSQL",
                 "Python"
             ],
             "description": "Odoo is business management software which includes CRM, ecommerce, billing, accounting, manufacturing, warehouse, project management, and inventory management.",
             "website": "https://odoo.com"
+        },
+        "Odoo eCommerce": {
+            "implies": [
+                "Odoo"
+            ],
+            "description": "Odoo eCommerce is the online store module of the Odoo business management software.",
+            "website": "https://www.odoo.com/app/ecommerce"
         },
         "Offerista": {
             "description": "Offerista is a retail-marketing network; publisher pages embed its brochure widgets served from marktjagd.com and offerista.com.",
@@ -34157,6 +34259,10 @@
             "description": "Privasee is a self-compliance tool designed to simplify GDPR for SMEs, enabling them to understand their data and mitigate risks effectively.",
             "website": "https://www.privasee.io"
         },
+        "PrivateBin": {
+            "description": "PrivateBin is a free, open-source pastebin in which the server has zero knowledge of the pasted data, which is encrypted and decrypted in the browser.",
+            "website": "https://privatebin.info"
+        },
         "Prive": {
             "js": [
                 "prive_shopper_portal_widget",
@@ -35934,7 +36040,7 @@
                 "reactonrails"
             ],
             "html": [
-                "\u003c[^\u003e]+data-react"
+                "\u003c[^\u003c\u003e]+data-react"
             ],
             "meta": {
                 "description": [
@@ -38766,6 +38872,15 @@
                 ]
             },
             "website": "https://www.seamlesscms.com"
+        },
+        "SearXNG": {
+            "meta": {
+                "generator": [
+                    "^searxng/([\\d.]+)\\;version:\\1"
+                ]
+            },
+            "description": "SearXNG is a free, open-source metasearch engine that aggregates results from other search services without tracking its users.",
+            "website": "https://docs.searxng.org"
         },
         "Search Magic": {
             "js": [
@@ -50679,10 +50794,6 @@
                 "link": "rel=\"https://api\\.w\\.org/\"",
                 "x-pingback": "/xmlrpc\\.php$"
             },
-            "html": [
-                "\u003clink rel=[\"']stylesheet[\"'] [^\u003e]+/wp-(?:content|includes)/",
-                "\u003clink[^\u003e]+s\\d+\\.wp\\.com"
-            ],
             "meta": {
                 "generator": [
                     "^wordpress(?: ([\\d.]+))?\\;version:\\1"
@@ -50859,6 +50970,10 @@
             ],
             "description": "Wowza Video Player is a robust, industry standard player that provides HTML5, HLS, MPEG-DASH, and LL-DASH playback.",
             "website": "https://www.wowza.com/video/player"
+        },
+        "Wrike": {
+            "description": "Wrike is a cloud-based project management and collaboration platform.",
+            "website": "https://www.wrike.com"
         },
         "Wt": {
             "js": [
