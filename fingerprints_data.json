@@ -13837,6 +13837,18 @@
             "description": "Elromco is a software platform that provides moving companies with a CRM and management solution.",
             "website": "https://www.elromco.com"
         },
+        "EmDash": {
+            "meta": {
+                "generator": [
+                    "^emdash(?:\\s([\\d.]+))?$\\;version:\\1"
+                ]
+            },
+            "implies": [
+                "Astro"
+            ],
+            "description": "EmDash is an open-source CMS built on Astro that runs on Cloudflare Workers or Node.js.",
+            "website": "https://emdashcms.com"
+        },
         "Email Encoder for Wordpress": {
             "description": "Protect email addresses and phone numbers from spambots.",
             "website": "https://wordpress.org/plugins/email-encoder-bundle"
@@ -20171,35 +20183,23 @@
             "description": "Hostinger is an employee-owned Web hosting provider and internet domain registrar.",
             "website": "https://www.hostinger.com"
         },
+        "Hostinger AI Builder": {
+            "headers": {
+                "x-powered-by": "^(?:hostinger ai builder|hostinger horizons|hostingerwebsitebuilder)$"
+            },
+            "meta": {
+                "generator": [
+                    "^hostinger (?:ai builder|horizons|website builder)$"
+                ]
+            },
+            "description": "Hostinger AI Builder (formerly Hostinger Website Builder and Hostinger Horizons) is a website and web app builder with a drag-and-drop editor and an AI agent mode that generates sites from text prompts.",
+            "website": "https://www.hostinger.com/ai-builder"
+        },
         "Hostinger CDN": {
             "headers": {
                 "server": "hcdn"
             },
             "description": "Hostinger Content Delivery Network (CDN).",
-            "website": "https://www.hostinger.com"
-        },
-        "Hostinger Horizons": {
-            "headers": {
-                "x-powered-by": "^hostinger horizons$"
-            },
-            "meta": {
-                "generator": [
-                    "^hostinger horizons$"
-                ]
-            },
-            "description": "Hostinger Horizons is a no-code web app builder designed to simplify web application creation without requiring programming knowledge.",
-            "website": "https://www.hostinger.com/horizons"
-        },
-        "Hostinger Website Builder": {
-            "meta": {
-                "generator": [
-                    "hostinger website builder"
-                ]
-            },
-            "implies": [
-                "Vue.js"
-            ],
-            "description": "Hostinger Website Builder is a web-based platform that allows users to create and design websites without needing to write code or have extensive technical knowledge.",
             "website": "https://www.hostinger.com"
         },
         "Hostiq": {
@@ -41960,6 +41960,26 @@
             "description": "Solvemate is a customer service automation platform that enables brands to deliver quality customer service through meaningful conversations via chatbots.",
             "website": "https://www.solvemate.com"
         },
+        "Solvexo": {
+            "js": [
+                "solvexo",
+                "solvexo.platform",
+                "solvexo.shop"
+            ],
+            "headers": {
+                "x-powered-by": "^solvexo$",
+                "x-solvexo-platform": "",
+                "x-solvexo-store": ""
+            },
+            "meta": {
+                "generator": [
+                    "^solvexo$"
+                ],
+                "solvexo-shop-id": []
+            },
+            "description": "Solvexo is an all-in-one commerce platform for online stores, point of sale, digital products and services.",
+            "website": "https://www.solvexo.store"
+        },
         "Solvvy": {
             "js": [
                 "solvvy"
@@ -47038,6 +47058,13 @@
             "description": "Ueeshop is a ecommerce platform from China.",
             "website": "https://www.ueeshop.com"
         },
+        "Ultanimus": {
+            "js": [
+                "ultanimus.track"
+            ],
+            "description": "Ultanimus is a cookieless web and product analytics platform.",
+            "website": "https://ultanimus.com"
+        },
         "Ultimate": {
             "js": [
                 "ultimateailogin",
@@ -50974,6 +51001,15 @@
         "Wrike": {
             "description": "Wrike is a cloud-based project management and collaboration platform.",
             "website": "https://www.wrike.com"
+        },
+        "WriteFreely": {
+            "meta": {
+                "generator": [
+                    "^writefreely$"
+                ]
+            },
+            "description": "WriteFreely is a free, open-source, minimalist blogging platform that federates over ActivityPub.",
+            "website": "https://writefreely.org"
         },
         "Wt": {
             "js": [
